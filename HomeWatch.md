@@ -19,3 +19,7 @@ Système de cotation à étoiles avec une partie commentaire.
 Il serait entre autres possible d’aller récupérer diverses critiques de films venant des sites de critique les plus réputés comme Allociné ou Rotten Tomatoes, de pouvoir visionner leurs bande-annonce, voire de proposer les séances disponibles dans les cinémas les plus proches (si le temps nous le permet). Ces fonctionnalités seront basées sur la technologie du Socket.
 
 ___
+
+## NOTRE DIAGRAMME UML DU PROJET JAVA: VIDEOTHQUE
+
+
