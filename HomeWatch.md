@@ -20,6 +20,6 @@ Il serait entre autres possible d’aller récupérer diverses critiques de film
 
 ___
 
-## NOTRE DIAGRAMME UML DU PROJET JAVA: VIDEOTHQUE
+## NOTRE DIAGRAMME UML DU PROJET JAVA: VIDEOTHQUE:
 
-![digram uml](https://github.com/bastiaens/Homewatch/blob/master/Diagram_UML_videoth%C3%A9que.pdf)
+![Diagramme uml videothèque](https://github.com/bastiaens/Homewatch/blob/master/Diagramme_UML_videoth%C3%A9que.jpg)
