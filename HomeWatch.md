@@ -10,7 +10,7 @@ ___
 Créer un programme qui fera office de gestionnaire de film. L’utilisateur aura à sa disposition plusieurs fonctionnalités qui lui permettront de Cataloguer, trier, coter ces films, ou rechercher une œuvre selon son titre, son genre, et ses acteurs.
 
 ___
-## DESCRIPTIF CAHIER DES CHARGES
+## DESCRIPTIF DU CAHIER DES CHARGES
 Ce programme Java de gestion de films gère un catalogue de films contenant chacun un descriptif (avec réalisateurs, acteurs principaux, année de sortie, scénario, studio, affiche et autres informations).
 
 Ce programme dispose d’une fonction de recherche de films, de différents classements sur base du genre, des notes, l’ajout/retrait de films au catalogue,
@@ -20,6 +20,6 @@ Il serait entre autres possible d’aller récupérer diverses critiques de film
 
 ___
 
-## NOTRE DIAGRAMME UML DU PROJET JAVA: VIDEOTHQUE:
+## NOTRE DIAGRAMME UML DU PROJET JAVA: VIDEOTHEQUE:
 
 ![Diagramme uml videothèque](https://github.com/bastiaens/Homewatch/blob/master/Diagramme_UML_videoth%C3%A9que.jpg)
