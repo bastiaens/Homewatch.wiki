@@ -23,3 +23,9 @@ ___
 ## NOTRE DIAGRAMME UML DU PROJET JAVA: VIDEOTHEQUE:
 
 ![Diagramme uml videothèque](https://github.com/bastiaens/Homewatch/blob/master/Diagramme_UML_videoth%C3%A9que.jpg)
+
+## NOTRE BASE DE DONNEE DU PROJET JAVA: VIDEOTHEQUE:
+
+![ DB videothèque](https://github.com/bastiaens/Homewatch/blob/master/Diagramme_UML_videoth%C3%A9que.jpg)
+
+
