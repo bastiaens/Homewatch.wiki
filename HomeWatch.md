@@ -53,7 +53,7 @@ _Utiliser le fichier.jar :_
 
 Ce fichier permet de faire la connexion entre votre DB et eclipse, c’est un pilote.
 
-_Son Utilisation :_
+* Son Utilisation :
 
 L’application comporte deux vues différentes :
 Une vue console : permet de tapez des lignes de commandes pour recevoir plusieurs données sur les films stockées dans la base de données.
