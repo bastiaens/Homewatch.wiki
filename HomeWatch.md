@@ -1,4 +1,4 @@
-# EPHEC Projet Java 2016 - HomeWatch
+1. # EPHEC Projet Java 2016 - HomeWatch
 ___
 ## COMPOSITION DU GROUPE
 - Olivier Bastiaens
@@ -43,11 +43,11 @@ Enfin faite la même chose mais avec le fichier Videothque_data.txt, pour avoir 
 
 Le code java :
 
--Ouvrez Eclipse et commencer par créer un nouveau projet java. 
--Cliquez sur file > new>java project et suivez les étapes.
--Ensuite créer 3 package (Home.controleur, Home.modele, Home.vue) cliquez sur le dossier créer > clic droit sur scr >new package et suivez les étapes.
--Téléchargez les différents fichiers qui se trouve dans le dossier Vue, modele, controleur
--Puis 
+* Ouvrez Eclipse et commencer par créer un nouveau projet java. 
+* Cliquez sur file > new>java project et suivez les étapes.
+* Ensuite créer 3 package (Home.controleur, Home.modele, Home.vue) cliquez sur le dossier créer > clic droit sur scr >new       package et suivez les étapes.
+* Téléchargez les différents fichiers qui se trouve dans le dossier Vue, modele, controleur
+* Puis 
 
 Utiliser le fichier.jar :
 
