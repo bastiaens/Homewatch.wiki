@@ -30,4 +30,10 @@ ___
 ![ DB videothèque](https://github.com/bastiaens/Homewatch/blob/master/videot.jpg)
 ___
 
+## MODE D'EMPLOI POUR INSTALLER ET UTILISER L'APPLICATION :
+
+- installation de l'application:
+
+Tout d'abord télécharger le programme MySql et Eclipse. Ensuite commencer  
+
 
