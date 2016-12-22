@@ -34,14 +34,14 @@ ___
 
 - installation de l'application:
 
-Base de données
+_Base de données_
 
 Tout d'abord télécharger le programme MySQL et Eclipse. Ensuite commencer par créer une base de données. Pour cela, lancer MySQL et connecter-vous à la base de données par défaut. Puis cliquez sur l’icône (SQL +), un onglet SQL File apparaîtra.
 Télécharger le fichier texte (Videothque_script.txt) qui peut se trouve dans le dossier (data_base).
 Copier le script dans l’onglet SQL File et exécuter le en appuyant sur l’icône éclaire.
 Enfin faite la même chose mais avec le fichier Videothque_data.txt, pour avoir déjà quelques données dans votre base de données.
 
-Le code java :
+_Le code java :_
 
 * Ouvrez Eclipse et commencer par créer un nouveau projet java. 
 * Cliquez sur file > new>java project et suivez les étapes.
@@ -49,8 +49,15 @@ Le code java :
 * Téléchargez les différents fichiers qui se trouve dans le dossier Vue, modele, controleur
 * Puis 
 
-Utiliser le fichier.jar :
+_Utiliser le fichier.jar :_
 
 Ce fichier permet de faire la connexion entre votre DB et eclipse, c’est un pilote.
+
+_Son Utilisation :_
+
+L’application comporte deux vues différentes :
+Une vue console : permet de tapez des lignes de commandes pour recevoir plusieurs données sur les films stockées dans la base de données.
+Une vue console : permet de tapez des lignes de commandes pour recevoir plusieurs données sur les films stockées dans la base de données.
+Une Gui (Graphical user interface) : permet au moyen de quelques clic de buttons de recevoir plusieurs données sur les films stockés dans la base de données. Et cela Présentées dans des tableaux de manière claire.
 
 
