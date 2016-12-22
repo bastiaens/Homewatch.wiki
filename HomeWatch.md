@@ -34,6 +34,23 @@ ___
 
 - installation de l'application:
 
-Tout d'abord télécharger le programme MySql et Eclipse. Ensuite commencer  
+Base de données
+
+Tout d'abord télécharger le programme MySQL et Eclipse. Ensuite commencer par créer une base de données. Pour cela, lancer MySQL et connecter-vous à la base de données par défaut. Puis cliquez sur l’icône (SQL +), un onglet SQL File apparaîtra.
+Télécharger le fichier texte (Videothque_script.txt) qui peut se trouve dans le dossier (data_base).
+Copier le script dans l’onglet SQL File et exécuter le en appuyant sur l’icône éclaire.
+Enfin faite la même chose mais avec le fichier Videothque_data.txt, pour avoir déjà quelques données dans votre base de données.
+
+Le code java :
+
+-Ouvrez Eclipse et commencer par créer un nouveau projet java. 
+-Cliquez sur file > new>java project et suivez les étapes.
+-Ensuite créer 3 package (Home.controleur, Home.modele, Home.vue) cliquez sur le dossier créer > clic droit sur scr >new package et suivez les étapes.
+-Téléchargez les différents fichiers qui se trouve dans le dossier Vue, modele, controleur
+-Puis 
+
+Utiliser le fichier.jar :
+
+Ce fichier permet de faire la connexion entre votre DB et eclipse, c’est un pilote.
 
 
