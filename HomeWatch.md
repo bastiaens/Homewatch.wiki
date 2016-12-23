@@ -110,25 +110,29 @@ Comme vous pouvez le voir, cette interface est composée de plusieurs partie :
 __Récupérer tous les films:__
 
 Un fois l'application lancé, appuyé sur le bouton afficheCatalogue.
+
 Une fois cela fait, tous les films vont apparaître dans la table.
 
 __Afficher la liste d’acteurs:__
 
 Si vous désirez avoir une information supplémentaire sur un film sélectionné, comme par exemple les acteurs qui ont joués dans ce film.
 
-__Sélectionnez un film:__
+Sélectionnez un film
 
 Cliquez sur le bouton Afficher acteurs.
+
 La liste des acteurs correspondant au film sélectionné apparaît.
 
 __Rechercher un film:__
 
 Entrez le titre du film rechercher dans le champ texte du haut.
+
 Cliquez sur le bouton Recherche.
 
 __Ajouté un film :__
 
 Entrez dans les champs texte à côté de la table les différents informations (titre, genre, …)
+
 Cliquez sur le bouton nouveau.
 
 __Supprimer un film __
