@@ -117,7 +117,7 @@ __Afficher la liste d’acteurs:__
 
 Si vous désirez avoir une information supplémentaire sur un film sélectionné, comme par exemple les acteurs qui ont joués dans ce film.
 
-Sélectionnez un film
+**Sélectionnez un film:**
 
 Cliquez sur le bouton Afficher acteurs.
 
