@@ -65,11 +65,11 @@ Une Gui (Graphical user interface) : permet au moyen de quelques clic de buttons
 
 Un fois que l'application console lancé, un menu apparaît qui vous donne le choix de 5 options :
 
-1. 1. Recherché un film
-1. 1. Ajouter un film
-1. 1. Mettre à jour un film
-1. 1. Supprimer un film
-1. 1. Quitter
+1 Recherché un film
+1 Ajouter un film
+1 Mettre à jour un film
+1 Supprimer un film
+1 Quitter
 
 Pour choisir une des options, il suffit de taper un des numéros.
 
