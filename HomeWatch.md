@@ -43,15 +43,8 @@ Enfin faites la même chose mais avec le fichier Videotheque_data.txt, pour avoi
 
 _Le code java :_
 
-* Ouvrez Eclipse et commencez par créer un nouveau projet java. 
-* Cliquez sur file > new>java project et suivez les étapes.
-* Ensuite créez 3 packages (Home.controleur, Home.modele, Home.vue) cliquez sur le dossier créer > clic droit sur src >new       package et suivez les étapes.
-* Téléchargez les différents fichiers qui se trouve dans le dossier Vue, modele, controleur
-* Puis 
-
-_Utiliser le fichier.jar :_
-
-Ce fichier permet de faire la connexion entre votre DB et eclipse, c’est un pilote.
+* Télécharger le fichier HomeWatch0.jar 
+* Exécuter ce fichier depuis la console Windows(cmd) 
 
 * Son Utilisation :
 
