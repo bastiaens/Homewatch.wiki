@@ -135,10 +135,12 @@ Entrez dans les champs texte à côté de la table les différents informations 
 
 Cliquez sur le bouton nouveau.
 
-__Supprimer un film __
+_Supprimer un film _
 
 Cliquez sur le bouton AfficheCatalogue pour avoir tous les films.
+
 Entrez le titre du film que vous voulez supprimer dans le champ texte du haut.
+
 Cliquez sur le bouton Supprimer.
 
 
