@@ -74,6 +74,7 @@ Un fois que l'application console lancé, un menu apparaît qui vous donne le ch
 Pour choisir une des options, il suffit de taper un des numéros.
 
 __Recherché un film__
+
 Cette option vous demande d’entrer un titre de film, puis renvoie tous les détails du film demander.
 
 
