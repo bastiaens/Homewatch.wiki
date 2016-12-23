@@ -44,13 +44,13 @@ Enfin faites la même chose mais avec le fichier Videotheque_data.txt, pour avoi
 _Le code java :_
 
 * Télécharger le fichier HomeWatch0.jar 
-* Exécuter ce fichier depuis la console Windows(cmd) 
+* Exécuter ce fichier depuis la console Windows(cmd) via la commande java -jar "nomdufichier.jar" 
 
 * Son Utilisation :
 
 L’application comporte deux vues différentes:
 
-Une vue console : permet de tapez des lignes de commandes pour recevoir plusieurs données sur les films stockées dans la base de données.
+Une vue console : permet de taper des lignes de commandes pour recevoir plusieurs données sur les films stockées dans la base de données.
 
 Une GUI (Graphical user interface) : permet au moyen de quelques clic de buttons de recevoir plusieurs données sur les films stockés dans la base de données. Et cela Présentées dans un tableau de manière claire.
 
