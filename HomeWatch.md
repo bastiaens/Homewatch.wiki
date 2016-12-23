@@ -59,7 +59,7 @@ L’application comporte deux vues différentes:
 
 Une vue console : permet de tapez des lignes de commandes pour recevoir plusieurs données sur les films stockées dans la base de données.
 
-Une Gui (Graphical user interface) : permet au moyen de quelques clic de buttons de recevoir plusieurs données sur les films stockés dans la base de données. Et cela Présentées dans des tableaux de manière claire.
+Une Gui (Graphical user interface) : permet au moyen de quelques clic de buttons de recevoir plusieurs données sur les films stockés dans la base de données. Et cela Présentées dans un tableau de manière claire.
 
 * L’utilisation de la vue console :
 
