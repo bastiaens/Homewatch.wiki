@@ -135,7 +135,7 @@ Entrez dans les champs texte à côté de la table les différents informations 
 
 Cliquez sur le bouton nouveau.
 
-_Supprimer un film:_
+**Supprimer un film:**
 
 Cliquez sur le bouton AfficheCatalogue pour avoir tous les films.
 
