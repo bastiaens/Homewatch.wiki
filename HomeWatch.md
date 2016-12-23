@@ -1,4 +1,4 @@
-1. # EPHEC Projet Java 2016 - HomeWatch
+## EPHEC Projet Java 2016 - HomeWatch
 ___
 ## COMPOSITION DU GROUPE
 - Olivier Bastiaens
