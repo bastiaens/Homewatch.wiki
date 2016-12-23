@@ -55,9 +55,12 @@ Ce fichier permet de faire la connexion entre votre DB et eclipse, c’est un pi
 
 * Son Utilisation :
 
-L’application comporte deux vues différentes :
+L’application comporte deux vues différentes:
+
 Une vue console : permet de tapez des lignes de commandes pour recevoir plusieurs données sur les films stockées dans la base de données.
-Une vue console : permet de tapez des lignes de commandes pour recevoir plusieurs données sur les films stockées dans la base de données.
+
 Une Gui (Graphical user interface) : permet au moyen de quelques clic de buttons de recevoir plusieurs données sur les films stockés dans la base de données. Et cela Présentées dans des tableaux de manière claire.
+
+
 
 
